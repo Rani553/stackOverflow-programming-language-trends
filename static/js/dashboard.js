@@ -103,6 +103,7 @@ async function loadStats() {
         <div class="stat-value">${stats.year_range}</div>
         <div class="stat-label">Year Coverage</div>
         <div class="stat-sublabel">Historical trend window</div>
+        
       </div>
       <div class="stat-card fade-in" style="--accent-color: #4ade80">
         <span class="stat-icon">🏆</span>
